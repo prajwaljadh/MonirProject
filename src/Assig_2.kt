@@ -7,6 +7,6 @@ fun printLength(str: String?) {
 }
 
 fun main() {
-    printLength("Kotlin")
-    printLength(null)
+    printLength("str=Kotlin")
+    printLength(str =null)
 }
